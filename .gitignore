@@ -1,0 +1,7 @@
+build/bin
+node_modules
+frontend/dist
+config_history
+
+# Machine-specific cross-repo symlink, never committed
+MC-Contract

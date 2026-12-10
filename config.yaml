@@ -1,0 +1,5 @@
+# Placeholder config committed to git. Replace the secret locally (or via the
+# Config view); SaveConfig backs up the previous file to config_history/.
+upstream_url: http://127.0.0.1:2778
+super_client_id: hrpauth-internal-super
+super_client_secret: REPLACE_WITH_SUPER_CLIENT_SECRET
